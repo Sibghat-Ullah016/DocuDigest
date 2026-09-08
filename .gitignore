@@ -1,0 +1,15 @@
+# Python environment
+venv/
+__pycache__/
+*.pyc
+
+# Environment secrets
+.env
+
+# Pipeline outputs & sample test artifacts
+outputs/
+*.log
+
+# VS Code / IDE settings
+.vscode/
+.idea/
